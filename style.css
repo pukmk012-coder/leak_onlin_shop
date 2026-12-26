@@ -1,6 +1,6 @@
 
 body{
-    background-color: rgb(21, 162, 138);
+    background-color: rgb(138, 177, 170);
     margin: 0px;
 }
 .nav{
@@ -37,7 +37,8 @@ body{
 }
 .title{
   padding: 2%;
-  font-family: khmer os ;
+  font-family: khmer os bokor ;
+  color: #190505;
 }
 
 * { box-sizing: border-box; }
@@ -72,8 +73,8 @@ body{
   text-align: center;
   justify-content: center;
   align-items: center;
-  color: #fff;
-  font-family: khmer os ;
+  color: #1a0505;
+  font-family: khmer os bokor ;
   font-size: 15px;
 
  
